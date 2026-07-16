@@ -14,12 +14,12 @@
 
 | # | Perp DEX | Chain | 24h Volume | Open Interest | Max Leverage | Link |
 | --- | --- | --- | --- | --- | --- | --- |
-| 1 | **Hyperliquid** | Hyperliquid L1 | $9.0B | $7.7B | 50x | [hyperliquid.xyz](https://app.hyperliquid.xyz/join/COINMONKS) |
-| 2 | **Aster** | BNB Chain | $2.1B | $2.0B | 1001x | [asterdex.com](https://www.asterdex.com/en/referral/TKNnF8) |
+| 1 | **Hyperliquid** | Hyperliquid L1 | $9.0B | $7.7B | 50x | [hyperliquid.xyz](https://app.hyperliquid.xyz/) |
+| 2 | **Aster** | BNB Chain | $2.1B | $2.0B | 1001x | [asterdex.com](https://www.asterdex.com/) |
 | 3 | **Lighter** | zkLighter / Ethereum | $1.9B | $762M | 50x | [app.lighter.xyz](https://app.lighter.xyz/) |
-| 4 | **edgeX** | Ethereum (StarkEx) | $1.6B | $958M | 100x | [edgex.exchange](https://pro.edgex.exchange/referral/934416936) |
+| 4 | **edgeX** | Ethereum (StarkEx) | $1.6B | $958M | 100x | [edgex.exchange](https://pro.edgex.exchange/) |
 | 5 | **GRVT** | ZKsync | $1.0B | $493M | 50x | [grvt.io](https://grvt.io/) |
-| 6 | **ApeX Protocol** | Multi-chain | $1.2B | $141M | — | [apex.exchange](https://omni.apex.exchange/referral?referralCode=FHGH1S3R!) |
+| 6 | **ApeX Protocol** | Multi-chain | $1.2B | $141M | — | [apex.exchange](https://apex.exchange/) |
 | 7 | **StandX Perps** | Multi-chain | $577M | $139M | 100x | [standx.com](https://standx.com/) |
 | 8 | **trade.xyz** | Hyperliquid L1 | $569M | $1.85B | 20x | [trade.xyz](https://app.trade.xyz/) |
 | 9 | **Variational (Omni)** | Arbitrum | $495M | $663M | 50x | [variational.io](https://omni.variational.io/) |
@@ -60,7 +60,7 @@ The two dominant architectures are:
 
 - 🏷️ **Volume-tier badging** — each DEX shows scale so you can spot the heavy hitters
 - 🔗 **Chain coverage** — sortable by chain
-- 🎁 **Referral-aware** — many entries include public referral codes (use the maintainer's where present, or skip — your choice)
+- 🧭 **Neutral by design** — every link points to the protocol's canonical URL, no referral codes, no affiliate tracking
 - 🛠️ **Beyond the venues** — terminals, bots, analytics and infra are first-class entries, not afterthoughts
 - 🔮 **2026-current** — emerging venues (Pacifica, Lighter, edgeX, Ostium, GRVT, Reya, MegaETH, Monad) are tracked alongside legacy
 
@@ -109,19 +109,19 @@ The market-leaders by volume, OI, and trader attention. These are the venues mos
 
 | Perp DEX | Chain | Architecture | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- | --- |
-| ⚡ **Hyperliquid** | Hyperliquid L1 | On-chain CLOB | App-chain orderbook, native vaults, HIP-3 builder DEXs, 50x leverage | 🟢 Live | [hyperliquid.xyz](https://app.hyperliquid.xyz/join/COINMONKS) |
-| ⚡ **Aster** | BNB Chain | CLOB | 1001x leverage, capital-efficient execution, AsterDEX token | 🟢 Live | [asterdex.com](https://www.asterdex.com/en/referral/TKNnF8) |
+| ⚡ **Hyperliquid** | Hyperliquid L1 | On-chain CLOB | App-chain orderbook, native vaults, HIP-3 builder DEXs, 50x leverage | 🟢 Live | [hyperliquid.xyz](https://app.hyperliquid.xyz/) |
+| ⚡ **Aster** | BNB Chain | CLOB | 1001x leverage, capital-efficient execution, AsterDEX token | 🟢 Live | [asterdex.com](https://www.asterdex.com/) |
 | ⚡ **Lighter** 🆕 | zkLighter (Ethereum) | zk-CLOB | Zero fees (0/0%), $675M airdrop in Dec 2025 | 🟢 Live | [lighter.xyz](https://app.lighter.xyz/) |
-| ⚡ **edgeX** 🆕 | Ethereum (StarkEx) | CLOB | Ultra-low latency, incubated by Amber Group | 🟢 Live | [edgex.exchange](https://pro.edgex.exchange/referral/934416936) |
-| **dYdX V4** | dYdX Chain (Cosmos) | CLOB | The OG perp DEX, fully decentralised v4, governance token | 🟢 Live | [dydx.trade](https://dydx.trade/?ref=CoinCodeCap) |
-| **GMX** | Arbitrum, Avalanche | Oracle pool (GLP/GM) | Pool-based, 50x leverage, deep TVL, established | 🟢 Live | [gmx.io](https://gmx.io/#/?ref=COINMOKS) |
+| ⚡ **edgeX** 🆕 | Ethereum (StarkEx) | CLOB | Ultra-low latency, incubated by Amber Group | 🟢 Live | [edgex.exchange](https://pro.edgex.exchange/) |
+| **dYdX V4** | dYdX Chain (Cosmos) | CLOB | The OG perp DEX, fully decentralised v4, governance token | 🟢 Live | [dydx.trade](https://dydx.trade/) |
+| **GMX** | Arbitrum, Avalanche | Oracle pool (GLP/GM) | Pool-based, 50x leverage, deep TVL, established | 🟢 Live | [gmx.io](https://gmx.io/) |
 | **Jupiter Perps** | Solana | JLP pool / oracle | Solana's biggest perp by OI, no-slippage on large orders | 🟢 Live | [jup.ag/perps](https://jup.ag/perps) |
-| **Drift Protocol** | Solana | Hybrid CLOB + AMM | 101x leverage, deep Solana integration | 🟢 Live | [drift.trade](https://app.drift.trade/ref/bogo) |
+| **Drift Protocol** | Solana | Hybrid CLOB + AMM | 101x leverage, deep Solana integration | 🟢 Live | [drift.trade](https://drift.trade/) |
 | **Aevo** | Aevo L2 (OP Stack) | Off-chain match / on-chain settle | Perps + options + structured products in one margin acct | 🟢 Live | [aevo.xyz](https://www.aevo.xyz/) |
 | **Paradex** | StarkNet | Privacy CLOB | Zero fees, privacy-preserving, Paradigm-backed | 🟢 Live | [paradex.trade](https://app.paradex.trade/) |
 | **GRVT** 🆕 | ZKsync | Hybrid CLOB | Up to 15% APY on USDC, 50x leverage, KYC-optional | 🟢 Live | [grvt.io](https://grvt.io/) |
 | **Pacifica** 🆕 | Solana | CLOB | Ex-Binance / FTX / Jane Street team, AI tools | 🟢 Live | [pacifica.fi](https://app.pacifica.fi/) |
-| **ApeX Protocol** | Multi-chain | CLOB | Long-running multi-chain perp venue | 🟢 Live | [apex.exchange](https://omni.apex.exchange/referral?referralCode=FHGH1S3R!) |
+| **ApeX Protocol** | Multi-chain | CLOB | Long-running multi-chain perp venue | 🟢 Live | [apex.exchange](https://apex.exchange/) |
 
 ---
 
@@ -131,7 +131,7 @@ Hyperliquid is an app-specific L1 with a fully on-chain orderbook plus EVM compa
 
 | Project | Type | Notes | Status | Link |
 | --- | --- | --- | --- | --- |
-| **Hyperliquid Native App** | DEX | The default app at app.hyperliquid.xyz, 100+ perps + spot | 🟢 Live | [app.hyperliquid.xyz](https://app.hyperliquid.xyz/join/COINMONKS) |
+| **Hyperliquid Native App** | DEX | The default app at app.hyperliquid.xyz, 100+ perps + spot | 🟢 Live | [app.hyperliquid.xyz](https://app.hyperliquid.xyz/) |
 | **trade.xyz** | Builder DEX (HIP-3) | TradFi markets — equities, commodities, oil — as 24/7 perps | 🟢 Live | [trade.xyz](https://app.trade.xyz/) |
 | **Phantom Perps** | Front-end | Hyperliquid perps inside the Phantom wallet | 🟢 Live | [phantom.com](https://phantom.com/) |
 | **MetaMask Perps** | Front-end | Hyperliquid perps in MetaMask | 🟢 Live | [metamask.io](https://metamask.io/) |
@@ -155,13 +155,13 @@ Solana hosts the second-largest perp ecosystem after Hyperliquid, with 400ms slo
 | Perp DEX | Architecture | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- |
 | **Jupiter Perps** | JLP pool / oracle | Solana's biggest perp by OI, deep liquidity | 🟢 Live | [jup.ag/perps](https://jup.ag/perps) |
-| **Drift Protocol** | Hybrid CLOB + AMM | 101x leverage, perpetuals + spot + lending | 🟢 Live | [drift.trade](https://app.drift.trade/ref/bogo) |
+| **Drift Protocol** | Hybrid CLOB + AMM | 101x leverage, perpetuals + spot + lending | 🟢 Live | [drift.trade](https://drift.trade/) |
 | **Pacifica** 🆕 | CLOB | Ex-Binance / Jane Street team, AI tooling | 🟢 Live | [pacifica.fi](https://app.pacifica.fi/) |
 | **GMTrade** | Pool / oracle | Solana-native perps | 🟢 Live | [gmtrade.xyz](https://gmtrade.xyz/) |
 | **Decibel** | CLOB | Solana-native CLOB for perps | 🟢 Live | [decibel.trade](https://app.decibel.trade/) |
 | **FlashTrade** | Pool | 100x leverage, oracle-priced | 🟢 Live | [flash.trade](https://www.flash.trade/) |
 | **Raydium Perps** | Pool | Perp module from the Raydium DEX | 🟢 Live | [perps.raydium.io](https://perps.raydium.io/) |
-| **01 Exchange** | CLOB | Solana perp + options DEX | 🟢 Live | [01.xyz](https://01.xyz/ref/019d20fd-360e-714b-a67a-4f2f91676313) |
+| **01 Exchange** | CLOB | Solana perp + options DEX | 🟢 Live | [01.xyz](https://01.xyz/) |
 | **Mango Markets** | CLOB | OG Solana perp + spot + lending | 🟢 Live | [mango.markets](https://app.mango.markets/) |
 | **Zeta Markets** | CLOB | Solana derivatives platform | 🟢 Live | [zeta.markets](https://www.zeta.markets/) |
 | **Phoenix** | CLOB | Solana orderbook used by perp front-ends | 🟢 Live | [phoenix.trade](https://www.phoenix.trade/) |
@@ -178,7 +178,7 @@ Arbitrum was the original "perp DEX chain" — and despite Hyperliquid's rise, i
 
 | Perp DEX | Architecture | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- |
-| **GMX** | Oracle pool (GLP/GM) | The classic pool-based perp DEX | 🟢 Live | [gmx.io](https://gmx.io/#/?ref=COINMOKS) |
+| **GMX** | Oracle pool (GLP/GM) | The classic pool-based perp DEX | 🟢 Live | [gmx.io](https://gmx.io/) |
 | **Variational (Omni)** | RFQ / OTC | Pro-grade RFQ trading, 50x leverage | 🟢 Live | [variational.io](https://omni.variational.io/) |
 | **Ostium** 🆕 | Pool | RWA + crypto perps, 200x leverage, SPX/oil/forex | 🟢 Live | [ostium.app](https://app.ostium.com/) |
 | **Antarctic** | Pool | 100x leverage, Arbitrum-native | 🟢 Live | [antarctic.live](https://partner.antarctic.live/) |
@@ -211,11 +211,11 @@ Arbitrum was the original "perp DEX chain" — and despite Hyperliquid's rise, i
 
 | Perp DEX | Architecture | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- |
-| **Aster** ⚡ | CLOB | 1001x leverage, top-3 perp DEX globally | 🟢 Live | [asterdex.com](https://www.asterdex.com/en/referral/TKNnF8) |
-| **ApolloX** | CLOB | Long-running BSC perp venue | 🟢 Live | [apollox.com](https://www.apollox.com/en/futures/ref/10238720) |
+| **Aster** ⚡ | CLOB | 1001x leverage, top-3 perp DEX globally | 🟢 Live | [asterdex.com](https://www.asterdex.com/) |
+| **ApolloX** | CLOB | Long-running BSC perp venue | 🟢 Live | [apollox.com](https://www.apollox.com/) |
 | **Level Finance** | Pool | LVL token, multi-asset pool | 🟢 Live | [level.finance](https://app.level.finance/) |
 | **PancakeSwap Perps** | Pool | Perpetuals from the PancakeSwap DEX | 🟢 Live | [pancakeswap.finance](https://perp.pancakeswap.finance/) |
-| **MYX Finance** | CLOB | 50x leverage, BNB-native | 🟢 Live | [myx.finance](https://app.myx.finance/referrals?invitationCode=5M2V7QF) |
+| **MYX Finance** | CLOB | 50x leverage, BNB-native | 🟢 Live | [myx.finance](https://myx.finance/) |
 
 ---
 
@@ -224,10 +224,10 @@ Arbitrum was the original "perp DEX chain" — and despite Hyperliquid's rise, i
 | Perp DEX | Chain | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- |
 | **Lighter** ⚡ 🆕 | zkLighter (Ethereum) | Zero fees, $675M Dec 2025 airdrop | 🟢 Live | [lighter.xyz](https://app.lighter.xyz/) |
-| **edgeX** ⚡ 🆕 | Ethereum (StarkEx) | Amber Group, 100x, ultra-low latency | 🟢 Live | [edgex.exchange](https://pro.edgex.exchange/referral/934416936) |
+| **edgeX** ⚡ 🆕 | Ethereum (StarkEx) | Amber Group, 100x, ultra-low latency | 🟢 Live | [edgex.exchange](https://pro.edgex.exchange/) |
 | **GRVT** 🆕 | ZKsync | Up to 15% APY USDC, 50x | 🟢 Live | [grvt.io](https://grvt.io/) |
 | **Paradex** | StarkNet | Privacy CLOB, Paradigm-backed | 🟢 Live | [paradex.trade](https://app.paradex.trade/) |
-| **Extended** | StarkNet | 100x leverage, StarkNet-native | 🟢 Live | [extended.exchange](https://app.extended.exchange/join/BOGO) |
+| **Extended** | StarkNet | 100x leverage, StarkNet-native | 🟢 Live | [extended.exchange](https://app.extended.exchange/) |
 | **Hibachi** | zkVM | 25x leverage with zk proofs | 🟢 Live | [hibachi.xyz](https://hibachi.xyz/) |
 | **SynFutures V3** | Multi-chain | Permissionless perp listing | 🟢 Live | [synfutures.com](https://trade.synfutures.com/) |
 | **Satori Perp** | zkSync | Low-fee zk perps | 🟢 Live | [satori.finance](https://trade.satori.finance/) |
@@ -321,7 +321,7 @@ These sit on top of multiple perp DEXs and route orders for best execution, unif
 | **Orderly Network** | 30+ chains | Liquidity layer powering Kodiak, Logx, others | 🟢 Live | [orderly.network](https://orderly.network) |
 | **Logx Trade** | Orderly-powered | Multi-chain perp aggregator | 🟢 Live | [logx.trade](https://logx.trade/) |
 | **Mux Protocol** | GMX / Gains / others | Aggregator pool for cross-venue perps | 🟢 Live | [mux.network](https://mux.network/) |
-| **Rabbitx** | Multi-DEX | Centralised UX over decentralised settlement | 🟢 Live | [rabbitx.io](https://app.rabbitx.io?ref=CBNV5RYNXV) |
+| **Rabbitx** | Multi-DEX | Centralised UX over decentralised settlement | 🟢 Live | [rabbitx.io](https://rabbitx.io/) |
 | **Tread.fi** | Multi-chain perps | Cross-venue perp aggregator | 🟢 Live | [tread.fi](https://app.tread.fi/) |
 
 ---
@@ -351,6 +351,7 @@ Funding rates, open interest, liquidation maps, volume comparisons, market-share
 | Tool | Coverage | Notable Features | Link |
 | --- | --- | --- | --- |
 | **DefiLlama Perps** | All on-chain perp DEXs | Canonical 24h volume, OI, fees ranking | [defillama.com/perps](https://defillama.com/perps) |
+| **OpenChainBench** | 20+ perp DEXs | Live taker fee, funding, and execution slot benchmarks from 3 regions, open methodology, CC-BY-4.0 data, Zenodo DOI | [openchainbench.com](https://openchainbench.com/products/perp-fees) |
 | **PerpVision** | 75+ DEXs | TVL, volume, OI, fees, leverage compare | [perpvision.0xtria.dev](https://perpvision.0xtria.dev/) |
 | **PerpFinder** | Cross-DEX | Trader tools: funding, OI, liquidations, calculators | [perpfinder.com](https://perpfinder.com/) |
 | **PerpScope** | Cross-DEX | Compare fees, points, airdrops across perp DEXs | [perpscope.com](https://www.perpscope.com/) |
@@ -375,7 +376,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **Hyperbot** | Hyperliquid + Aster | 600K+ tracked addresses, AI tags, ms-level Telegram alerts | 🟢 Live | [hyperbot.network](https://hyperbot.network/) |
 | **HyperTracker** | Hyperliquid | Wallet behaviour & top trader monitoring | 🟢 Live | [hypertracker.xyz](https://hypertracker.xyz/) |
 | **PerpFinder Whale Tracker** | Hyperliquid | Top 20 accounts, 60s refresh | 🟢 Live | [perpfinder.com/tools/whales](https://perpfinder.com/tools/whales) |
-| **Copin** | Hyperliquid + 20 perp DEXs | 600K+ on-chain traders, copy or alert | 🟢 Live | [copin.io](https://app.copin.io?ref=IPSPYN) |
+| **Copin** | Hyperliquid + 20 perp DEXs | 600K+ on-chain traders, copy or alert | 🟢 Live | [copin.io](https://copin.io/) |
 | **HyperX** | Hyperliquid | Native Hyperliquid trader discovery + copy | 🟢 Live | [hyperx.app](https://hyperx.app/) |
 | **whale-tracker-mcp** | Multi-chain | MCP server for whale tx tracking via AI agents | 🟢 Live | [GitHub](https://github.com/kukapay/whale-tracker-mcp) |
 | **hyperliquid-whalealert-mcp** | Hyperliquid | Real-time whale alerts via MCP | 🟢 Live | [GitHub](https://github.com/kukapay/hyperliquid-whalealert-mcp) |
@@ -387,10 +388,10 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | Platform | Coverage | Notable Features | Status | Link |
 | --- | --- | --- | --- | --- |
 | **Hyperliquid Native Vaults** | Hyperliquid | On-chain copy via vault deposits, 10% profit share | 🟢 Live | [app.hyperliquid.xyz/vaults](https://app.hyperliquid.xyz/vaults) |
-| **Copin** | 20+ perp DEXs | 600K+ traders, full PnL transparency, one-click | 🟢 Live | [copin.io](https://app.copin.io?ref=IPSPYN) |
+| **Copin** | 20+ perp DEXs | 600K+ traders, full PnL transparency, one-click | 🟢 Live | [copin.io](https://copin.io/) |
 | **HyperX** | Hyperliquid | Native trader discovery + position mirroring | 🟢 Live | [hyperx.app](https://hyperx.app/) |
 | **Hyperdash** | Hyperliquid | Copy trading + analytics + TWAP | 🟢 Live | [hyperdash.com](https://hyperdash.com/) |
-| **WunderTrading** | Multi-DEX | TradingView webhook copy + bots | 🟢 Live | [wundertrading.com](https://wundertrading.com/en/trader/register?ref=wbt8e5404fc) |
+| **WunderTrading** | Multi-DEX | TradingView webhook copy + bots | 🟢 Live | [wundertrading.com](https://wundertrading.com/) |
 | **goodcryptoX** | Multi-DEX | Multi-venue automation incl. Hyperliquid | 🟢 Live | [goodcrypto.app](https://goodcrypto.app/) |
 | **Hyperbot** | Hyperliquid + Aster | AI-tagged copy trading, 0.1% service fee | 🟢 Live | [hyperbot.network](https://hyperbot.network/) |
 
@@ -406,7 +407,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **Hyperliquid Python SDK** | SDK | Official Python SDK for custom bots | 🟢 Live | [hyperliquid-python-sdk](https://github.com/hyperliquid-dex/hyperliquid-python-sdk) |
 | **freqtrade-mcp** | MCP bot bridge | Connect Freqtrade trading bot to LLMs via MCP | 🟢 Live | [GitHub](https://github.com/kukapay/freqtrade-mcp) |
 | **uniswap-trader-mcp** | MCP trader | Automated DEX trading for AI agents | 🟢 Live | [GitHub](https://github.com/kukapay/uniswap-trader-mcp) |
-| **3Commas** | CEX + DEX | Bots, grid, DCA, signals | 🟢 Live | [3commas.io](https://app.3commas.io/auth/registration?utm_source=referral&utm_medium=cabinet&c=coinmonks) |
+| **3Commas** | CEX + DEX | Bots, grid, DCA, signals | 🟢 Live | [3commas.io](https://3commas.io/) |
 | **Cryptohopper** | CEX + DEX | Cloud trading bots | 🟢 Live | [cryptohopper.com](https://www.cryptohopper.com/?atid=15596) |
 | **xlev-v Hyperliquid Bot** | Open-source | GitHub-hosted Hyperliquid bot | 🟢 Live | [GitHub](https://github.com/xlev-v/Hyperliquid-Trading-Bot) |
 
@@ -434,7 +435,7 @@ Hyperliquid's fully on-chain orderbook means **everyone's positions are public**
 | **DeBank** | EVM + Hyperliquid | Cross-chain wallet & DeFi tracking | 🟢 Live | [debank.com](https://debank.com/) |
 | **Zapper** | EVM | DeFi portfolio + perp positions | 🟢 Live | [zapper.xyz](https://zapper.xyz/) |
 | **Octav API** | 20+ chains | Portfolio MCP — DeFi positions + tx history | 🟢 Live | [GitHub](https://github.com/Octav-Labs/octav-api-mcp) |
-| **Coin Stats** | Multi-chain | Mobile portfolio + perp position tracking | 🟢 Live | [coinstats.app](https://coinstats.app/r/coincodecap/) |
+| **Coin Stats** | Multi-chain | Mobile portfolio + perp position tracking | 🟢 Live | [coinstats.app](https://coinstats.app/) |
 
 ---
 
@@ -493,6 +494,7 @@ Connect AI agents (Claude, Cursor, ChatGPT) directly to perp DEX data and execut
 
 ### Rankings & Stats
 - [**DefiLlama Perps**](https://defillama.com/perps) — Canonical 24h volume / OI / fee ranking
+- [**OpenChainBench**](https://openchainbench.com/products/perp-fees) — Live taker fee, funding rate, and execution slot benchmarks from 3 regions, open methodology
 - [**PerpVision**](https://perpvision.0xtria.dev/) — TVL, volume, OI, fees, leverage compare across 75+ DEXs
 - [**PerpFinder**](https://perpfinder.com/) — Best perp DEX guides & calculators
 - [**PerpScope**](https://www.perpscope.com/) — Compare fees, points, airdrops
@@ -537,7 +539,7 @@ PRs absolutely welcome — the perp DEX space ships *fast* and we'd rather over-
    - Must offer perpetual futures (or be a tool that directly serves perp traders)
    - Not a CEX, not a spot-only DEX
 4. **One row per project.** Use the legend (🟢 / 🟡 / 🔴 / ⚡ / 🆕) consistently.
-5. **No referral spam.** A single referral link per row is fine; multiple is not.
+5. **No referral or affiliate links.** All URLs must point to the protocol's canonical entry (no `?ref=`, `/referral/`, `/join/<code>`, `invitationCode=`). Referral link submissions are rejected.
 6. Open a PR with a one-line summary of what you added and why it belongs.
 
 For corrections (broken links, inactive projects, stale stats) — open an issue or a PR with a brief note.
